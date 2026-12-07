@@ -8,11 +8,11 @@ to test the tool with a different county. The script generates ranked tables and
 ```text
 User_Specified_County_Tool/
 ├── final_script.py                   # ArcPy pipeline for processing input files
-├── CRASH_DAUPHIN_2021.csv              # Tabular PennDOT crash data for Dauphin County (2021)
-├── CRASH_DAUPHIN_2022.csv              # Tabular PennDOT crash data for Dauphin County (2022)
-├── CRASH_DAUPHIN_2023.csv              # Tabular PennDOT crash data for Dauphin County (2023)
-├── CRASH_DAUPHIN_2024.csv              # Tabular PennDOT crash data for Dauphin County (2024)
-├── CRASH_DAUPHIN_2025.csv              # Tabular PennDOT crash data for Dauphin County (2025)
+├── CRASH_DAUPHIN_2021.csv            # Tabular PennDOT crash data for Dauphin County (2021)
+├── CRASH_DAUPHIN_2022.csv            # Tabular PennDOT crash data for Dauphin County (2022)
+├── CRASH_DAUPHIN_2023.csv            # Tabular PennDOT crash data for Dauphin County (2023)
+├── CRASH_DAUPHIN_2024.csv            # Tabular PennDOT crash data for Dauphin County (2024)
+├── CRASH_DAUPHIN_2025.csv            # Tabular PennDOT crash data for Dauphin County (2025)
 ├── PaCounty2026_07_PA.shp            # PASDA Pennsylvania County Boundaries
 ├── RMSTRAFFIC__Traffic_Volumes_.shp  # PennDOT statewide traffic volume roadway data
 ├── roadwayadmin_.shp                 # PennDOT statewide road segment data
@@ -31,7 +31,7 @@ PA_crash_script.py generates two primary groups of deliverables:
 - Tables (CSVs) of road segments ranked by crash counts, traffic volume, crashes per million vehicles, exposure, percent grade, sinuosity
 
 ```
-Perry_County_Crashes/
+User_Specified_County_Tool/
 ├── all_crashes.csv                          # Combined 2021-2025 crash records (with SEVERITY_FLAG)
 ├── crashes.gdb/
 │   │
@@ -47,13 +47,13 @@ Perry_County_Crashes/
 │   ├── dem_mosaic_PA                        # Projected elevation mosaic
 │   │
 │   │  # County clips
-│   ├── PERRY                                # Perry County boundary polygon
-│   ├── PERRY_crashes                        # Crash points clipped to Perry County
-│   ├── PERRY_Roads                          # Road segments clipped to Perry County
-│   ├── PERRY_Traffic_Vol                    # Traffic volume segments clipped to Perry County
+│   ├── {COUNTY_NAME}                        # User-specified county boundary polygon
+│   ├── {COUNTY_NAME}_crashes                # Crash points clipped to county boundary
+│   ├── {COUNTY_NAME}_Roads                  # Road segments clipped to county boundary
+│   ├── {COUNTY_NAME}_Traffic_Vol            # Traffic volume segments clipped to county boundary
 │   │
 │   │  # Joins and crash frequency
-│   ├── PERRY_road_data                      # Roads joined with traffic volume (AADT + speed limit)
+│   ├── {COUNTY_NAME}_road_data              # Roads joined with traffic volume (AADT + speed limit)
 │   ├── crashes_seg_j                        # Crash points joined to nearest road segment (30 m)
 │   ├── Roads_Crash_Counts                   # Road segments with all crash metrics, grade, and sinuosity
 │   │
