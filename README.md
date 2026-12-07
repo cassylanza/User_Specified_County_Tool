@@ -1,4 +1,4 @@
-# Perry County Crash Analysis
+# User-Specified PA County Tool
 This automated ArcPy script, completed for a CP-6581/ Programming for GIS final course project at Georgia Tech, uses PennDOT crash and road data to analyze frequency of motor vehicle accidents
 for a user-specified county in Pennsylvania. This repository provides sample data for an 
 analysis of Dauphin County. Users will have to download crash data themselves if they desire
